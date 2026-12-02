@@ -1,0 +1,11 @@
+{
+  "type": "vibecraft:verdant_hollow",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "vibecraft:verdant_hollow",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "vibecraft:verdant_hollow"
+    }
+  }
+}

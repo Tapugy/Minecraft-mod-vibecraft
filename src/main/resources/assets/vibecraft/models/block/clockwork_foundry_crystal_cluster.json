@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "vibecraft:block/clockwork_foundry_crystal_cluster"
+  }
+}

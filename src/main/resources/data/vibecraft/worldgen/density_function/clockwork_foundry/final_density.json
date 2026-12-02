@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:add",
+  "left": {
+    "type": "minecraft:mul",
+    "left": 0.9,
+    "right": {
+      "type": "minecraft:gradient",
+      "axis": "y",
+      "from_coordinate": -64,
+      "from_value": 1.6,
+      "to_coordinate": 320,
+      "to_value": -1.2
+    }
+  },
+  "right": {
+    "type": "minecraft:mul",
+    "left": 0.25,
+    "right": {
+      "type": "minecraft:noise",
+      "noise": "minecraft:ridge",
+      "xz_scale": 1.0,
+      "y_scale": 0.0
+    }
+  }
+}

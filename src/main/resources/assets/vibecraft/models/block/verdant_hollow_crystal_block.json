@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "vibecraft:block/verdant_hollow_crystal_block"
+  }
+}

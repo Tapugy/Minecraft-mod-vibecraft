@@ -1,0 +1,23 @@
+{
+  "sea_level": 56,
+  "disable_mob_generation": false,
+  "legacy_random_source": false,
+  "default_block": "vibecraft:candy_chaos_base",
+  "default_fluid": "minecraft:water",
+  "noise": {
+    "min_y": -64,
+    "height": 384
+  },
+  "noise_router": {
+    "chunk_surface_level": "vibecraft:candy_chaos/chunk_surface_level",
+    "continents": "vibecraft:candy_chaos/continents",
+    "depth": "vibecraft:candy_chaos/depth",
+    "erosion": "vibecraft:candy_chaos/erosion",
+    "final_density": "vibecraft:candy_chaos/final_density",
+    "ridges": "vibecraft:candy_chaos/ridges",
+    "temperature": "vibecraft:candy_chaos/temperature",
+    "vegetation": "vibecraft:candy_chaos/vegetation"
+  },
+  "spawn_target": [],
+  "material_rule": "vibecraft:candy_chaos"
+}

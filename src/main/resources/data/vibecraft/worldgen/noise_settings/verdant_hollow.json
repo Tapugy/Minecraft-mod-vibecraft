@@ -1,0 +1,23 @@
+{
+  "sea_level": 40,
+  "disable_mob_generation": false,
+  "legacy_random_source": false,
+  "default_block": "vibecraft:verdant_hollow_base",
+  "default_fluid": "minecraft:water",
+  "noise": {
+    "min_y": -64,
+    "height": 384
+  },
+  "noise_router": {
+    "chunk_surface_level": "vibecraft:verdant_hollow/chunk_surface_level",
+    "continents": "vibecraft:verdant_hollow/continents",
+    "depth": "vibecraft:verdant_hollow/depth",
+    "erosion": "vibecraft:verdant_hollow/erosion",
+    "final_density": "vibecraft:verdant_hollow/final_density",
+    "ridges": "vibecraft:verdant_hollow/ridges",
+    "temperature": "vibecraft:verdant_hollow/temperature",
+    "vegetation": "vibecraft:verdant_hollow/vegetation"
+  },
+  "spawn_target": [],
+  "material_rule": "vibecraft:verdant_hollow"
+}

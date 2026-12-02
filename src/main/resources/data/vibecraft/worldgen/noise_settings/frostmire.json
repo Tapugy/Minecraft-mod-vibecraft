@@ -1,0 +1,23 @@
+{
+  "sea_level": 48,
+  "disable_mob_generation": false,
+  "legacy_random_source": false,
+  "default_block": "vibecraft:frostmire_base",
+  "default_fluid": "minecraft:water",
+  "noise": {
+    "min_y": -64,
+    "height": 384
+  },
+  "noise_router": {
+    "chunk_surface_level": "vibecraft:frostmire/chunk_surface_level",
+    "continents": "vibecraft:frostmire/continents",
+    "depth": "vibecraft:frostmire/depth",
+    "erosion": "vibecraft:frostmire/erosion",
+    "final_density": "vibecraft:frostmire/final_density",
+    "ridges": "vibecraft:frostmire/ridges",
+    "temperature": "vibecraft:frostmire/temperature",
+    "vegetation": "vibecraft:frostmire/vegetation"
+  },
+  "spawn_target": [],
+  "material_rule": "vibecraft:frostmire"
+}

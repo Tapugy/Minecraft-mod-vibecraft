@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "vibecraft:block/clockwork_foundry_base",
+    "down": "vibecraft:block/clockwork_foundry_base",
+    "up": "vibecraft:block/clockwork_foundry_grass_top",
+    "north": "vibecraft:block/clockwork_foundry_path",
+    "south": "vibecraft:block/clockwork_foundry_path",
+    "west": "vibecraft:block/clockwork_foundry_path",
+    "east": "vibecraft:block/clockwork_foundry_path"
+  }
+}

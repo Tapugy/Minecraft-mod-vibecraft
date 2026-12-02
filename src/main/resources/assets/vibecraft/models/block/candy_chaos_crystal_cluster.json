@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "vibecraft:block/candy_chaos_crystal_cluster"
+  }
+}

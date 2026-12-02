@@ -1,0 +1,47 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.4,
+  "downfall": 0.1,
+  "effects": {
+    "water_color": "#d88f1e"
+  },
+  "attributes": {
+    "minecraft:visual/sky_color": "#2b2118",
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "monster": [
+            {
+              "type": "vibecraft:gearling",
+              "weight": 24,
+              "count": 3
+            }
+          ],
+          "creature": [
+            {
+              "type": "vibecraft:bolt_beetle",
+              "weight": 12,
+              "count": 4
+            }
+          ]
+        }
+      },
+      "modifier": "overlay"
+    }
+  },
+  "carvers": [],
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ]
+}

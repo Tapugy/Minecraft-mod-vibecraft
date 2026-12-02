@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "vibecraft:block/skybound_isles_crystal_cluster"
+  }
+}

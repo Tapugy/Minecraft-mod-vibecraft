@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "vibecraft",
+	"version": "${version}",
+	"name": "VibeCraft",
+	"description": "Ten wild dimensions, new blocks, new mobs, boss fights and dimensional rifts that leak into the Overworld. Inspired by the chaos of the classic Crazy Craft packs.",
+	"authors": [
+		"VibeCraft"
+	],
+	"contact": {
+		"homepage": "https://github.com/Tapugy/Minecraft-mod-vibecraft",
+		"sources": "https://github.com/Tapugy/Minecraft-mod-vibecraft"
+	},
+	"license": "MIT",
+	"icon": "assets/vibecraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.vibecraft.VibeCraft"
+		],
+		"client": [
+			"com.vibecraft.client.VibeCraftClient"
+		]
+	},
+	"mixins": [
+		"vibecraft.mixins.json",
+		{
+			"config": "vibecraft.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

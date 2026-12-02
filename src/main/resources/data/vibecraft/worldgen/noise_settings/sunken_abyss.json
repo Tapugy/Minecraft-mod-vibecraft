@@ -1,0 +1,23 @@
+{
+  "sea_level": 96,
+  "disable_mob_generation": false,
+  "legacy_random_source": false,
+  "default_block": "vibecraft:sunken_abyss_base",
+  "default_fluid": "minecraft:water",
+  "noise": {
+    "min_y": -64,
+    "height": 384
+  },
+  "noise_router": {
+    "chunk_surface_level": "vibecraft:sunken_abyss/chunk_surface_level",
+    "continents": "vibecraft:sunken_abyss/continents",
+    "depth": "vibecraft:sunken_abyss/depth",
+    "erosion": "vibecraft:sunken_abyss/erosion",
+    "final_density": "vibecraft:sunken_abyss/final_density",
+    "ridges": "vibecraft:sunken_abyss/ridges",
+    "temperature": "vibecraft:sunken_abyss/temperature",
+    "vegetation": "vibecraft:sunken_abyss/vegetation"
+  },
+  "spawn_target": [],
+  "material_rule": "vibecraft:sunken_abyss"
+}

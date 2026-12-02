@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "vibecraft:block/candy_chaos_base",
+    "down": "vibecraft:block/candy_chaos_base",
+    "up": "vibecraft:block/candy_chaos_grass_top",
+    "north": "vibecraft:block/candy_chaos_path",
+    "south": "vibecraft:block/candy_chaos_path",
+    "west": "vibecraft:block/candy_chaos_path",
+    "east": "vibecraft:block/candy_chaos_path"
+  }
+}

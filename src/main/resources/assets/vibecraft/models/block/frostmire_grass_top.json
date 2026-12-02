@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "vibecraft:block/frostmire_base",
+    "down": "vibecraft:block/frostmire_base",
+    "up": "vibecraft:block/frostmire_grass_top",
+    "north": "vibecraft:block/frostmire_path",
+    "south": "vibecraft:block/frostmire_path",
+    "west": "vibecraft:block/frostmire_path",
+    "east": "vibecraft:block/frostmire_path"
+  }
+}

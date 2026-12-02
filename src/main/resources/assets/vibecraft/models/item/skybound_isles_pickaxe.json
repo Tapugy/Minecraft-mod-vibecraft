@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "vibecraft:item/skybound_isles_pickaxe"
+  }
+}

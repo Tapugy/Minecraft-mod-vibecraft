@@ -1,0 +1,23 @@
+{
+  "sea_level": 0,
+  "disable_mob_generation": false,
+  "legacy_random_source": false,
+  "default_block": "vibecraft:voidscar_base",
+  "default_fluid": "minecraft:air",
+  "noise": {
+    "min_y": -64,
+    "height": 384
+  },
+  "noise_router": {
+    "chunk_surface_level": "vibecraft:voidscar/chunk_surface_level",
+    "continents": "vibecraft:voidscar/continents",
+    "depth": "vibecraft:voidscar/depth",
+    "erosion": "vibecraft:voidscar/erosion",
+    "final_density": "vibecraft:voidscar/final_density",
+    "ridges": "vibecraft:voidscar/ridges",
+    "temperature": "vibecraft:voidscar/temperature",
+    "vegetation": "vibecraft:voidscar/vegetation"
+  },
+  "spawn_target": [],
+  "material_rule": "vibecraft:voidscar"
+}

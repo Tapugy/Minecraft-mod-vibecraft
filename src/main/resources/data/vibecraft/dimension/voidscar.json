@@ -1,0 +1,11 @@
+{
+  "type": "vibecraft:voidscar",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "vibecraft:voidscar",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "vibecraft:voidscar"
+    }
+  }
+}

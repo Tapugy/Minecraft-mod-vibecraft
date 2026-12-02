@@ -1,0 +1,47 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.4,
+  "downfall": 0.1,
+  "effects": {
+    "water_color": "#0e6e8f"
+  },
+  "attributes": {
+    "minecraft:visual/sky_color": "#02141f",
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "monster": [
+            {
+              "type": "vibecraft:drowned_reaver",
+              "weight": 24,
+              "count": 3
+            }
+          ],
+          "creature": [
+            {
+              "type": "vibecraft:reef_glider",
+              "weight": 12,
+              "count": 4
+            }
+          ]
+        }
+      },
+      "modifier": "overlay"
+    }
+  },
+  "carvers": [],
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "vibecraft:emberfall",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "vibecraft:emberfall",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "vibecraft:emberfall"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "vibecraft:block/crystal_spires_base",
+    "down": "vibecraft:block/crystal_spires_base",
+    "up": "vibecraft:block/crystal_spires_grass_top",
+    "north": "vibecraft:block/crystal_spires_path",
+    "south": "vibecraft:block/crystal_spires_path",
+    "west": "vibecraft:block/crystal_spires_path",
+    "east": "vibecraft:block/crystal_spires_path"
+  }
+}

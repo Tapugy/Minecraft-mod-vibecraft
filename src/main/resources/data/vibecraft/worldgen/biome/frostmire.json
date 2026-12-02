@@ -1,0 +1,47 @@
+{
+  "has_precipitation": true,
+  "temperature": -0.4,
+  "downfall": 0.1,
+  "effects": {
+    "water_color": "#3e7fa8"
+  },
+  "attributes": {
+    "minecraft:visual/sky_color": "#9fd4e8",
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "monster": [
+            {
+              "type": "vibecraft:frost_warg",
+              "weight": 24,
+              "count": 3
+            }
+          ],
+          "creature": [
+            {
+              "type": "vibecraft:snow_hare",
+              "weight": 12,
+              "count": 4
+            }
+          ]
+        }
+      },
+      "modifier": "overlay"
+    }
+  },
+  "carvers": [],
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ]
+}

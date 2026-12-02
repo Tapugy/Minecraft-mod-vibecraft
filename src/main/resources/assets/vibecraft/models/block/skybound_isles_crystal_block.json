@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "vibecraft:block/skybound_isles_crystal_block"
+  }
+}

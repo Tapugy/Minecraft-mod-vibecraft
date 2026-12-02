@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "vibecraft:block/mushroom_depths_base",
+    "down": "vibecraft:block/mushroom_depths_base",
+    "up": "vibecraft:block/mushroom_depths_grass_top",
+    "north": "vibecraft:block/mushroom_depths_path",
+    "south": "vibecraft:block/mushroom_depths_path",
+    "west": "vibecraft:block/mushroom_depths_path",
+    "east": "vibecraft:block/mushroom_depths_path"
+  }
+}

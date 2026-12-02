@@ -1,0 +1,11 @@
+{
+  "type": "vibecraft:skybound_isles",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "vibecraft:skybound_isles",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "vibecraft:skybound_isles"
+    }
+  }
+}

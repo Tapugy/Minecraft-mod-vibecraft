@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "vibecraft:block/crystal_spires_crystal_cluster"
+  }
+}

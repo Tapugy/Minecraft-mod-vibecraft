@@ -1,0 +1,23 @@
+{
+  "sea_level": 12,
+  "disable_mob_generation": false,
+  "legacy_random_source": false,
+  "default_block": "vibecraft:emberfall_base",
+  "default_fluid": "minecraft:lava",
+  "noise": {
+    "min_y": -64,
+    "height": 384
+  },
+  "noise_router": {
+    "chunk_surface_level": "vibecraft:emberfall/chunk_surface_level",
+    "continents": "vibecraft:emberfall/continents",
+    "depth": "vibecraft:emberfall/depth",
+    "erosion": "vibecraft:emberfall/erosion",
+    "final_density": "vibecraft:emberfall/final_density",
+    "ridges": "vibecraft:emberfall/ridges",
+    "temperature": "vibecraft:emberfall/temperature",
+    "vegetation": "vibecraft:emberfall/vegetation"
+  },
+  "spawn_target": [],
+  "material_rule": "vibecraft:emberfall"
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "vibecraft:block/verdant_hollow_crystal_cluster"
+  }
+}

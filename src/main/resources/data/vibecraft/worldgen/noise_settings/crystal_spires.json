@@ -1,0 +1,23 @@
+{
+  "sea_level": 20,
+  "disable_mob_generation": false,
+  "legacy_random_source": false,
+  "default_block": "vibecraft:crystal_spires_base",
+  "default_fluid": "minecraft:water",
+  "noise": {
+    "min_y": -64,
+    "height": 384
+  },
+  "noise_router": {
+    "chunk_surface_level": "vibecraft:crystal_spires/chunk_surface_level",
+    "continents": "vibecraft:crystal_spires/continents",
+    "depth": "vibecraft:crystal_spires/depth",
+    "erosion": "vibecraft:crystal_spires/erosion",
+    "final_density": "vibecraft:crystal_spires/final_density",
+    "ridges": "vibecraft:crystal_spires/ridges",
+    "temperature": "vibecraft:crystal_spires/temperature",
+    "vegetation": "vibecraft:crystal_spires/vegetation"
+  },
+  "spawn_target": [],
+  "material_rule": "vibecraft:crystal_spires"
+}

@@ -1,0 +1,23 @@
+{
+  "sea_level": 8,
+  "disable_mob_generation": false,
+  "legacy_random_source": false,
+  "default_block": "vibecraft:mushroom_depths_base",
+  "default_fluid": "minecraft:water",
+  "noise": {
+    "min_y": -64,
+    "height": 384
+  },
+  "noise_router": {
+    "chunk_surface_level": "vibecraft:mushroom_depths/chunk_surface_level",
+    "continents": "vibecraft:mushroom_depths/continents",
+    "depth": "vibecraft:mushroom_depths/depth",
+    "erosion": "vibecraft:mushroom_depths/erosion",
+    "final_density": "vibecraft:mushroom_depths/final_density",
+    "ridges": "vibecraft:mushroom_depths/ridges",
+    "temperature": "vibecraft:mushroom_depths/temperature",
+    "vegetation": "vibecraft:mushroom_depths/vegetation"
+  },
+  "spawn_target": [],
+  "material_rule": "vibecraft:mushroom_depths"
+}

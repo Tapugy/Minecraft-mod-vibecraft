@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "vibecraft:block/voidscar_base",
+    "down": "vibecraft:block/voidscar_base",
+    "up": "vibecraft:block/voidscar_grass_top",
+    "north": "vibecraft:block/voidscar_path",
+    "south": "vibecraft:block/voidscar_path",
+    "west": "vibecraft:block/voidscar_path",
+    "east": "vibecraft:block/voidscar_path"
+  }
+}

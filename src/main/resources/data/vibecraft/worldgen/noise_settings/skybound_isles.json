@@ -1,0 +1,23 @@
+{
+  "sea_level": 60,
+  "disable_mob_generation": false,
+  "legacy_random_source": false,
+  "default_block": "vibecraft:skybound_isles_base",
+  "default_fluid": "minecraft:water",
+  "noise": {
+    "min_y": -64,
+    "height": 384
+  },
+  "noise_router": {
+    "chunk_surface_level": "vibecraft:skybound_isles/chunk_surface_level",
+    "continents": "vibecraft:skybound_isles/continents",
+    "depth": "vibecraft:skybound_isles/depth",
+    "erosion": "vibecraft:skybound_isles/erosion",
+    "final_density": "vibecraft:skybound_isles/final_density",
+    "ridges": "vibecraft:skybound_isles/ridges",
+    "temperature": "vibecraft:skybound_isles/temperature",
+    "vegetation": "vibecraft:skybound_isles/vegetation"
+  },
+  "spawn_target": [],
+  "material_rule": "vibecraft:skybound_isles"
+}

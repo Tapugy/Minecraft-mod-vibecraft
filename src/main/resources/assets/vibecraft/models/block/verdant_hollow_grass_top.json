@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "vibecraft:block/verdant_hollow_base",
+    "down": "vibecraft:block/verdant_hollow_base",
+    "up": "vibecraft:block/verdant_hollow_grass_top",
+    "north": "vibecraft:block/verdant_hollow_path",
+    "south": "vibecraft:block/verdant_hollow_path",
+    "west": "vibecraft:block/verdant_hollow_path",
+    "east": "vibecraft:block/verdant_hollow_path"
+  }
+}

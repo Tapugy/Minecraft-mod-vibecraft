@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "vibecraft:block/skybound_isles_base",
+    "down": "vibecraft:block/skybound_isles_base",
+    "up": "vibecraft:block/skybound_isles_grass_top",
+    "north": "vibecraft:block/skybound_isles_path",
+    "south": "vibecraft:block/skybound_isles_path",
+    "west": "vibecraft:block/skybound_isles_path",
+    "east": "vibecraft:block/skybound_isles_path"
+  }
+}

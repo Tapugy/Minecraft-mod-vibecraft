@@ -1,0 +1,11 @@
+{
+  "type": "vibecraft:mushroom_depths",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "vibecraft:mushroom_depths",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "vibecraft:mushroom_depths"
+    }
+  }
+}

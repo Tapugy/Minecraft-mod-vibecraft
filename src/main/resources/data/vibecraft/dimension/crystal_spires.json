@@ -1,0 +1,11 @@
+{
+  "type": "vibecraft:crystal_spires",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "vibecraft:crystal_spires",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "vibecraft:crystal_spires"
+    }
+  }
+}

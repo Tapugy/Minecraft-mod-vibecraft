@@ -1,0 +1,11 @@
+{
+  "type": "vibecraft:sunken_abyss",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "vibecraft:sunken_abyss",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "vibecraft:sunken_abyss"
+    }
+  }
+}

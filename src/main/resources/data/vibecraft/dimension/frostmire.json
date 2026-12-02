@@ -1,0 +1,11 @@
+{
+  "type": "vibecraft:frostmire",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "vibecraft:frostmire",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "vibecraft:frostmire"
+    }
+  }
+}

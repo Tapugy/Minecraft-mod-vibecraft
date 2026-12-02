@@ -1,0 +1,11 @@
+{
+  "type": "vibecraft:clockwork_foundry",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "vibecraft:clockwork_foundry",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "vibecraft:clockwork_foundry"
+    }
+  }
+}

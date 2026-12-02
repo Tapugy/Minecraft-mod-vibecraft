@@ -1,0 +1,23 @@
+{
+  "sea_level": 24,
+  "disable_mob_generation": false,
+  "legacy_random_source": false,
+  "default_block": "vibecraft:clockwork_foundry_base",
+  "default_fluid": "minecraft:water",
+  "noise": {
+    "min_y": -64,
+    "height": 384
+  },
+  "noise_router": {
+    "chunk_surface_level": "vibecraft:clockwork_foundry/chunk_surface_level",
+    "continents": "vibecraft:clockwork_foundry/continents",
+    "depth": "vibecraft:clockwork_foundry/depth",
+    "erosion": "vibecraft:clockwork_foundry/erosion",
+    "final_density": "vibecraft:clockwork_foundry/final_density",
+    "ridges": "vibecraft:clockwork_foundry/ridges",
+    "temperature": "vibecraft:clockwork_foundry/temperature",
+    "vegetation": "vibecraft:clockwork_foundry/vegetation"
+  },
+  "spawn_target": [],
+  "material_rule": "vibecraft:clockwork_foundry"
+}

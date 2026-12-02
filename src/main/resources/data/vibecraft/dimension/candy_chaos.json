@@ -1,0 +1,11 @@
+{
+  "type": "vibecraft:candy_chaos",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "vibecraft:candy_chaos",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "vibecraft:candy_chaos"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "vibecraft:block/emberfall_base",
+    "down": "vibecraft:block/emberfall_base",
+    "up": "vibecraft:block/emberfall_grass_top",
+    "north": "vibecraft:block/emberfall_path",
+    "south": "vibecraft:block/emberfall_path",
+    "west": "vibecraft:block/emberfall_path",
+    "east": "vibecraft:block/emberfall_path"
+  }
+}
